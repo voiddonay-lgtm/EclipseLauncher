@@ -1,0 +1,36 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.eclipseninja.launcher'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.eclipseninja.launcher.teste'
+        minSdk 26
+        targetSdk 34
+        versionCode 32
+        versionName '1.15.2'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // Nenhum dependency externa pesada de propósito (mantém o APK leve)
+}
